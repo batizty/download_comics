@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 下载/转换产物
+*.epub
+*.mobi
+*.cbz
+*.zip
+*.part
+*.log
+.download_state.json
