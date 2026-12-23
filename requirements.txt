@@ -1,0 +1,2 @@
+# 仅 convert_epub.py 旋转横置图片时需要；download_comics.py 只用 Python 标准库
+Pillow>=10.0.0
